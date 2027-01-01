@@ -1,0 +1,12 @@
+{
+  "ui_font_family": "Ubuntu, Inter, system-ui, -apple-system, sans-serif",
+  "mono_font_family": "Ubuntu Mono, JetBrains Mono, monospace",
+  "scale": {
+    "xs": "12px",
+    "sm": "13px",
+    "base": "14px",
+    "lg": "16px",
+    "xl": "20px",
+    "2xl": "24px"
+  }
+}

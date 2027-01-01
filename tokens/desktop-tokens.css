@@ -1,0 +1,16 @@
+/* LYRA Desktop Design Tokens (GTK4 / Web / Slint / Iced reference) */
+:root {
+  --lyra-bg-primary: #141824;
+  --lyra-bg-surface: #1c2233;
+  --lyra-bg-elevated: #252d42;
+  --lyra-border-subtle: #323c57;
+  --lyra-text-primary: #f1f5f9;
+  --lyra-text-secondary: #94a3b8;
+  --lyra-accent-primary: #38bdf8;
+  --lyra-accent-secondary: #818cf8;
+  --lyra-radius-sm: 8px;
+  --lyra-radius-md: 12px;
+  --lyra-radius-lg: 18px;
+  --lyra-font-ui: "Ubuntu", system-ui, sans-serif;
+  --lyra-font-mono: "Ubuntu Mono", monospace;
+}

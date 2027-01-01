@@ -1,0 +1,26 @@
+{
+  "ecosystem": "LYRA",
+  "workstation_products": [
+    {"id": "lyra-control-center", "lyra_name": "LYRA Control Center", "upstream": "Original LYRA", "desktop_id": "io.github.yakhrevan.lyra.ControlCenter", "license": "MIT", "category": "System"},
+    {"id": "alacritty", "lyra_name": "LYRA Terminal", "upstream": "Alacritty", "desktop_id": "io.github.yakhrevan.lyra.Terminal", "license": "Apache-2.0", "category": "Terminal"},
+    {"id": "zed", "lyra_name": "LYRA Code", "upstream": "Zed", "desktop_id": "io.github.yakhrevan.lyra.Code", "license": "GPL-3.0 / Apache-2.0", "category": "Development"},
+    {"id": "krokiet", "lyra_name": "LYRA Clean", "upstream": "Krokiet (Czkawka)", "desktop_id": "io.github.yakhrevan.lyra.Clean", "license": "MIT", "category": "Utility"},
+    {"id": "sniffnet", "lyra_name": "LYRA Network", "upstream": "Sniffnet", "desktop_id": "io.github.yakhrevan.lyra.Network", "license": "MIT / Apache-2.0", "category": "Network"},
+    {"id": "resources", "lyra_name": "LYRA Monitor", "upstream": "Resources", "desktop_id": "io.github.yakhrevan.lyra.Monitor", "license": "GPL-3.0", "category": "System"},
+    {"id": "nautilus", "lyra_name": "LYRA Files", "upstream": "GNOME Files (Nautilus)", "desktop_id": "org.gnome.Nautilus", "license": "GPL-3.0", "category": "Files"},
+    {"id": "loupe", "lyra_name": "LYRA Photos", "upstream": "GNOME Loupe", "desktop_id": "io.github.yakhrevan.lyra.Photos", "license": "GPL-3.0", "category": "Graphics"},
+    {"id": "amberol", "lyra_name": "LYRA Music", "upstream": "Amberol", "desktop_id": "io.github.yakhrevan.lyra.Music", "license": "GPL-3.0", "category": "AudioVideo"},
+    {"id": "pika-backup", "lyra_name": "LYRA Backup", "upstream": "Pika Backup", "desktop_id": "io.github.yakhrevan.lyra.Backup", "license": "GPL-3.0", "category": "Utility"},
+    {"id": "rustdesk", "lyra_name": "LYRA Remote", "upstream": "RustDesk", "desktop_id": "io.github.yakhrevan.lyra.Remote", "license": "AGPL-3.0", "category": "Network"},
+    {"id": "yazi", "lyra_name": "LYRA File Explorer", "upstream": "Yazi", "desktop_id": "io.github.yakhrevan.lyra.FileExplorer", "license": "MIT", "category": "Files"},
+    {"id": "gitui", "lyra_name": "LYRA Git", "upstream": "GitUI", "desktop_id": "io.github.yakhrevan.lyra.Git", "license": "MIT", "category": "Development"}
+  ],
+  "ecosystem_products": [
+    {"id": "lyra-assistant", "lyra_name": "LYRA Assistant", "repo": "LYRA-AI-Assistant", "platform": "Android / Python"},
+    {"id": "lyra-creative-cloud", "lyra_name": "LYRA Creative Cloud", "repo": "LYRA-Creative-Cloud", "platform": "Web / Python"},
+    {"id": "lyra-webviz", "lyra_name": "LYRA WebViz", "repo": "LYRA-WebViz", "platform": "Web / ROS 2"},
+    {"id": "lyra-ros-worlds", "lyra_name": "LYRA ROS Worlds", "repo": "LYRA-ROS-Worlds", "platform": "ROS 2 / Gazebo"},
+    {"id": "lyra-os-desktop", "lyra_name": "LYRA OS Desktop", "repo": "LYRA-OS-Desktop", "platform": "Linux"},
+    {"id": "orbit-fleet", "lyra_name": "ORBIT Fleet", "repo": "ORBIT-Fleet-Server / ORBIT-Robot-Agent", "platform": "C++ / JS"}
+  ]
+}

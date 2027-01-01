@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="lyraBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1c2233"/>
+      <stop offset="100%" stop-color="#0f1420"/>
+    </linearGradient>
+    <linearGradient id="lyraAccent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="url(#lyraBg)" stroke="#323c57" stroke-width="2"/>
+  <path d="M40 34 L40 90 L88 90" fill="none" stroke="url(#lyraAccent)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="84" cy="42" r="9" fill="#38bdf8"/>
+  <path d="M60 66 L84 42" fill="none" stroke="#818cf8" stroke-width="6" stroke-linecap="round"/>
+</svg>
