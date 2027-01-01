@@ -11,5 +11,10 @@ jobs:
     runs-on: ubuntu-22.04
     steps:
       - uses: actions/checkout@v4
-      - name: Validate brand & product registries
-        run: python3 scripts/validate_brand.py
+      - name: Install Pillow
+        run: python3 -m pip install pillow
+      - name: Validate brand registries, SVG/XML, and assets
+        run: |
+          python3 scripts/generate_assets.py
+          python3 scripts/validate_brand.py
+          sha256sum -c SHA256SUMS

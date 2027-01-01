@@ -1,0 +1,25 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "LYRA Product Naming Registry",
+  "type": "object",
+  "required": ["ecosystem", "workstation_products", "ecosystem_products"],
+  "properties": {
+    "ecosystem": { "type": "string", "const": "LYRA" },
+    "workstation_products": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "lyra_name", "upstream", "desktop_id", "license", "category"]
+      }
+    },
+    "ecosystem_products": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "lyra_name", "repo", "platform"]
+      }
+    }
+  }
+}

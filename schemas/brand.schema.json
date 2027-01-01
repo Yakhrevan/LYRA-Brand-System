@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "LYRA Brand Registry",
+  "type": "object",
+  "required": ["brand", "developer", "github_owner", "publisher_display_name", "namespace", "tagline"],
+  "properties": {
+    "brand": { "type": "string", "const": "LYRA" },
+    "developer": { "type": "string", "const": "Yakhrevan Sriramkumar" },
+    "github_owner": { "type": "string", "const": "Yakhrevan" },
+    "publisher_display_name": { "type": "string", "const": "LYRA Technologies" },
+    "legal_entity_verified": { "type": "boolean" },
+    "namespace": { "type": "string", "const": "io.github.yakhrevan.lyra" },
+    "tagline": { "type": "string", "const": "Intelligence. Engineering. Innovation." }
+  }
+}
