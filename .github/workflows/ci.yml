@@ -1,0 +1,15 @@
+name: LYRA-Brand-System CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validate:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate brand & product registries
+        run: python3 scripts/validate_brand.py
